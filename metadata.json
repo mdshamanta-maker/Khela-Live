@@ -1,0 +1,6 @@
+{
+  "name": "খেলা লাইভ",
+  "description": "ফেসবুক লাইভ স্ট্রিমিং ও ক্রিকেট-ফুটবল লাইভ স্কোরবোর্ড ব্রডকাস্ট স্টুডিও।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
